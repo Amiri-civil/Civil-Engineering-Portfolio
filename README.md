@@ -36,7 +36,7 @@ The Projects section presents five academic engineering projects covering water 
 - Rainfall-Runoff Modeling and Sensitivity Analysis
 - Water Distribution Network Design
 
-  ### Transportation Engineering
+### Transportation Engineering
 - Geometric Design of a Collector-Distributor Road
 
 ### Structural Design
