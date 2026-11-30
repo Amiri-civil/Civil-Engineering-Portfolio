@@ -1,6 +1,6 @@
 # Bachelor Thesis – Water, Environment, and Sustainable Development
 
-Evaluation of Water, Environmental, and Sustainable Development Courses in Undergraduate Civil Engineering Programs at Selected Asian Universities
+Evaluation of Courses Related to Water, Environment, and Sustainable Development in Undergraduate Civil Engineering Programs at Selected Asian Universities
 
 ## 📌 Overview
 
