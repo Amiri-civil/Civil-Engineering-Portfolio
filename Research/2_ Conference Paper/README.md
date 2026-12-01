@@ -1,6 +1,6 @@
 # Conference Paper – Sharif University Civil Engineering Congress
 
- Evaluation of Water, Environmental Engineering, and Sustainable Development Courses in the Undergraduate Civil Engineering Curricula of Iranian Universities: A Comparison of the Old and New Curricula
+ Evaluation of Courses Related to Water, Environmental Engineering, and Sustainable Development in the Undergraduate Civil Engineering Curricula of Iranian Universities: A Comparison of the Old and New Curricula
 
 ## 📌 Overview
 
