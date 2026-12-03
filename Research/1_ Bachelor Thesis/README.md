@@ -158,7 +158,7 @@ The research also reflects an academic interest in the relationship between engi
 
 - Full Bachelor's Thesis (Original Persian)
 - Full Bachelor's Thesis (English Translated Version)
-- BSC Thesis Proposal Form (Original Persian and English Translated Version)
+- BSc Thesis Proposal Form (Original Persian and English Translated Version)
 - BSc Thesis Presentation File (Original Persian and English Translated Version)
 - BSc Thesis Data & Figures Excel File (Original Persian and English Translated Version)
 - Supplementary Files (ZIP)
