@@ -77,7 +77,7 @@ The study was primarily based on existing academic documents rather than surveys
 
 ## 📊 Key Findings
 
-### 1. Integration of Water, Environmental engineering, and Sustainability
+### 1. Integration of Water, Environmental Engineering, and Sustainability
 
 The study found that all five universities included courses related to water resources, environmental protection, and sustainable development in their undergraduate Civil Engineering programs. However, the extent, depth, and structure of this coverage differed across institutions.
 
