@@ -60,6 +60,9 @@ The study employs a comparative and analytical approach based on document and cu
 
 - Full conference paper Original Persian (PDF)
 - Full Conference Paper English translated version (PDF)
+- Conference Presentation Poster (Original Persian and English Translated Version)
+- Conference Presentation Certificate (Original Persian and English Translated Version)
+- Conference Paper Data & Figures Excel Table (Original Persian and English Translated Version)
 - Supplementary Materials (ZIP)
 
 
