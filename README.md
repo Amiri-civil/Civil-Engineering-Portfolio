@@ -1,4 +1,4 @@
-# Civil Engineering Portfolio – Amiri Abdul Atiq
+# Civil Engineering Portfolio – Abdul Atiq Amiri
 
 I am a Civil Engineering graduate from Amirkabir University of Technology (Tehran Polytechnic). My academic background includes engineering projects in structural design, transportation, and water systems, along with research in water resources, environmental engineering, sustainable development, and intelligent transportation systems.
 
