@@ -4,7 +4,7 @@ Evaluation of Courses Related to Water, Environmental Engineering, and Sustainab
 
 ## 📌 Overview
 
-This bachelor's thesis investigates how water resources, environmental protection, and sustainable development are incorporated into undergraduate Civil Engineering curricula at five selected Asian universities. The research examines the content, structure, and extent of relevant courses, comparing the educational approaches adopted by universities in different academic and national contexts.
+This bachelor's thesis investigates how water resources, environmental engineering, and sustainable development are incorporated into undergraduate Civil Engineering curricula at five selected Asian universities. The research examines the content, structure, and extent of relevant courses, comparing the educational approaches adopted by universities in different academic and national contexts.
 
 The study focuses on the importance of preparing future civil engineers to address contemporary challenges such as water scarcity, environmental pollution, unsustainable urban development, and the growing need for environmentally responsible infrastructure.
 
