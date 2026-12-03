@@ -72,6 +72,7 @@ The analysis covers:
 
 - Full research article Original Persian (PDF)
 - Full research article English Translated Version (PDF)
+- Journal Paper Data & Figures_ Original Persian and English Translated Version (Excel)
 - Supplementary Materials (ZIP)
 
 ## 📚 Citation
