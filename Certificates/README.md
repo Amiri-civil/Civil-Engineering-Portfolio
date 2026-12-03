@@ -111,7 +111,7 @@ The IELTS Academic examination assessed my English language proficiency in the f
 
 ## 3_Certificate - 14th International Civil Engineering Congress, Sharif University of Technology- For paper presentation and publication
 
-### Evaluation of Water, Environmental, and Sustainable Development Courses in the Undergraduate Civil Engineering Curricula of Iranian Universities: A Comparison of the Old and New Curricula
+### Evaluation of Courses Related to Water, Environmental Engineering, and Sustainable Development in the Undergraduate Civil Engineering Curricula of Iranian Universities: A Comparison of the Old and New Curricula
 
 **Conference:** 14th International Congress on Civil Engineering  
 **Host Institution:** Sharif University of Technology, Tehran, Iran  
@@ -131,7 +131,7 @@ The study was developed from my undergraduate research on the role of water and 
 - Identification of curriculum areas relevant to emerging water and environmental challenges
 
  **Key findings:**
-1. The share of compulsory specialized credits related to water, environment, and sustainable development increased from 9% in the old curriculum to 21% in the revised curriculum.
+1. The share of compulsory specialized credits related to water, environmental engineering, and sustainable development increased from 9% in the old curriculum to 21% in the revised curriculum.
 2. The revised curriculum introduced courses such as Sustainable Development and Land Use Planning and moved selected electives into the compulsory curriculum.
 3. Further curriculum development and greater emphasis on practical and field-based learning remain important.
 
