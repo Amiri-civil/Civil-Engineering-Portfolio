@@ -24,7 +24,7 @@ These courses covered water governance, integrated water resources management, e
 - CEFR Level: B2
 
 ### Academic Conference
-Certificate of participation and research contribution at the **14th International Congress on Civil Engineering**, hosted by Sharif University of Technology, Iran, for a co-authored paper on water, environmental, and sustainable development-related courses in Civil Engineering curricula.
+Certificate of participation and research contribution at the **14th International Congress on Civil Engineering**, hosted by Sharif University of Technology, Iran, for a co-authored paper on water, environmental engineering, and sustainable development-related courses in Civil Engineering curricula.
 
 Further details and supporting certificates are available in the Certificates folder.
 
