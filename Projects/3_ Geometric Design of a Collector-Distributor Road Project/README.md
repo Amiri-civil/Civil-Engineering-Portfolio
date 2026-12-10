@@ -13,10 +13,10 @@ Both phases of the project, including the manual design and software-based desig
 - Preparation of preliminary design materials and related documentation
   <img width="857" height="573" alt="image" src="https://github.com/user-attachments/assets/8e0b3565-0532-4dae-9350-5ccd078c8098" />
 
-
 **Phase 2: Software-Based Design**
 - Development of the road design using engineering software
 - Preparation of design drawings, profiles, and other project outputs
+  <img width="936" height="671" alt="image" src="https://github.com/user-attachments/assets/66024497-1813-4c1e-a575-160d020adda7" />
 
 ## Design Components
 - Horizontal and vertical alignment
