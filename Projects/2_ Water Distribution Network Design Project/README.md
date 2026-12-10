@@ -4,7 +4,7 @@
 This project involved the design and hydraulic analysis of a water distribution network for the Yousefabad–Jahad Square area in Tehran, Iran. The study considered an estimated population of 26,679 people and a 25-year design period, focusing on meeting water demand, maintaining adequate pressure, and supporting future network requirements.
 
 <img width="683" height="443" alt="image" src="https://github.com/user-attachments/assets/1646cad0-1e92-4c2b-9ed3-e12112a4dd7b" />
-<img width="779" height="500" alt="image" src="https://github.com/user-attachments/assets/52a16223-6e88-4e00-9e8f-ad8c9664c9b6" />
+<img width="720" height="467" alt="image" src="https://github.com/user-attachments/assets/da29a077-c311-4e03-9c95-965e92542eb3" />
 <img width="729" height="473" alt="image" src="https://github.com/user-attachments/assets/660a59e7-b140-4e2b-8b62-8fd3ae3b1f50" />
 
 ## Project Execution
