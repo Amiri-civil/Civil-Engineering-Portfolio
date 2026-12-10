@@ -2,6 +2,9 @@
 
 Investigating the role of intelligent transportation systems (ITS) with approach of road transportation and the implementation of the ITS system in Iran until the end of 1400
 
+<img width="1110" height="660" alt="image" src="https://github.com/user-attachments/assets/7d60c056-4a3f-4b58-81bf-a49791a262f3" />
+
+
 ## 📌 Overview
 
 This study investigates the role of Intelligent Transportation Systems (ITS) in road transportation, focusing on their potential to improve traffic safety, operational efficiency, traffic management, and environmental performance. It also examines the implementation of ITS technologies across Iran up to the end of the Iranian year 1400 (2021–2022), using information reported by the Iran Road Maintenance and Transportation Organization.
