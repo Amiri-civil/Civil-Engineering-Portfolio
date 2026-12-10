@@ -4,6 +4,7 @@
 This project involved the structural analysis and design of a reinforced concrete building, covering structural modelling, design checks, and detailing of its main structural components.
 
 <img width="695" height="737" alt="image" src="https://github.com/user-attachments/assets/34fd610f-a781-4377-829d-61c448ce3190" />
+
 <img width="625" height="538" alt="image" src="https://github.com/user-attachments/assets/65cd2d6b-72bb-4e95-929a-4bcff6517b48" />
 
 
