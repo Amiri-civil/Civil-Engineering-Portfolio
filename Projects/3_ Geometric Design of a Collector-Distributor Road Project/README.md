@@ -11,6 +11,8 @@ Both phases of the project, including the manual design and software-based desig
 **Phase 1: Manual Design**
 - Manual geometric design calculations and procedures
 - Preparation of preliminary design materials and related documentation
+  <img width="857" height="573" alt="image" src="https://github.com/user-attachments/assets/8e0b3565-0532-4dae-9350-5ccd078c8098" />
+
 
 **Phase 2: Software-Based Design**
 - Development of the road design using engineering software
