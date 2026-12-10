@@ -2,6 +2,11 @@
 
 Evaluation of Courses Related to Water, Environmental Engineering, and Sustainable Development in Undergraduate Civil Engineering Programs at Selected Asian Universities
 
+<img width="752" height="437" alt="image" src="https://github.com/user-attachments/assets/72948043-0071-43f1-b438-24818378e5a5" />
+<img width="721" height="415" alt="image" src="https://github.com/user-attachments/assets/018eb016-5738-49a0-9aa0-66bcda413b28" />
+<img width="938" height="502" alt="image" src="https://github.com/user-attachments/assets/c6dcac0a-8e99-4e0d-8a5a-02e42d27d7b1" />
+
+
 ## 📌 Overview
 
 This bachelor's thesis investigates how water resources, environmental engineering, and sustainable development are incorporated into undergraduate Civil Engineering curricula at five selected Asian universities. The research examines the content, structure, and extent of relevant courses, comparing the educational approaches adopted by universities in different academic and national contexts.
