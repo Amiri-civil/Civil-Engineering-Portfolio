@@ -3,7 +3,8 @@
 ## Project Overview
 This project involved the structural analysis and design of a steel building, covering structural modelling, design verification, and evaluation of its main structural components.
 
-<img width="632" height="665" alt="image" src="https://github.com/user-attachments/assets/58e199b2-d2f9-4983-8474-7704f40ef7f0" />
+<img width="629" height="500" alt="image" src="https://github.com/user-attachments/assets/4d810194-7f7a-4529-be80-60f8d8e5ab69" />
+<img width="705" height="455" alt="image" src="https://github.com/user-attachments/assets/d4d4c0e0-9d39-4c61-8f9c-6ee1465fd57d" />
 
 ## Project Execution
 The project involved structural modelling, analysis, and design using engineering software, supported by design calculations and structural verification procedures.
