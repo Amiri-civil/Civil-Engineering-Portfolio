@@ -2,7 +2,7 @@
 
 ## Project Overview
 This project involved rainfall-runoff modeling and sensitivity analysis for a catchment in Golestan Province, Iran, using the HEC-HMS hydrological modeling software. The study focused on simulating runoff hydrographs, evaluating the influence of key hydrological parameters, and improving model performance through manual calibration.
-<img width="818" height="549" alt="image" src="https://github.com/user-attachments/assets/26c8f01b-51d7-4367-a680-d067ddc9fc71" />
+<img width="962" height="641" alt="image" src="https://github.com/user-attachments/assets/8857cad2-affa-40a7-902b-dcf2200ab01e" />
 <img width="881" height="548" alt="image" src="https://github.com/user-attachments/assets/9f299305-2a6f-4fac-bb3b-a80a90750e40" />
 
 ## Project Execution
