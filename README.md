@@ -14,8 +14,9 @@ Completed three Coursera courses related to water resources, environmental manag
 - **Water Resources Management and Policy** – University of Geneva, Switzerland
 - **Global Environmental Management** – Technical University of Denmark (DTU), Denmark
 - **Sustainable Urban Water Systems** – Politecnico di Milano, Italy
+- **Water Stewardship Academy** –  PepsiCo in collaboration with Arizona State University, The United States of America
 
-These courses covered water governance, integrated water resources management, environmental management, and sustainable urban water infrastructure.
+These courses covered water governance, integrated water resources management, environmental management, sustainable urban water infrastructure, and introduction to Groundwater and surface water. 
 
 ### English Language Proficiency
 **IELTS Academic – British Council**
