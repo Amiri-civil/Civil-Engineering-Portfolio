@@ -14,7 +14,7 @@ The following courses were completed through Coursera to strengthen my academic 
 **Platform:** Coursera  
 **Instructors:** Christian Bréthaut and Géraldine Pflieger
 **Completion Date:** September 27, 2026
-**Certificate:** (Water Resources Management and Policy.pdf)
+**Certificate:** (1_Water Resources Management and Policy.pdf)
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/F6225JPRFP2F
 
 This course explored the institutional, regulatory, and policy dimensions of water resources management, with particular attention to the challenges of managing water as a shared resource.
@@ -42,7 +42,7 @@ This course explored the institutional, regulatory, and policy dimensions of wat
 **Platform:** Coursera  
 **Instructors:** Henrik Bregnhøj and Steffen Foss Hansen
 **Completion Date:** October 12, 2026
-**Certificate:** (Global Environmental Management.pdf)
+**Certificate:** (2_Global Environmental Management.pdf)
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/CEA45HA0P22P
 
 This course examined global environmental challenges and the management approaches and technologies used to support sustainable development. It covered environmental management across urban and rural settings, including water systems, waste management, and the protection of natural resources.
@@ -70,7 +70,7 @@ This course examined global environmental challenges and the management approach
 **Platform:** Coursera  
 **Instructor:** Anita Raimondi
 **Completion Date:** October 18, 2026
-**Certificate:** (Sustainable Urban Water Systems.pdf)
+**Certificate:** (3_Sustainable Urban Water Systems.pdf)
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/FWEIA1Q5RW7N
 
 This course focused on sustainable approaches to urban water management and the development of more resilient, water-sensitive cities. Particular attention was given to stormwater control, nature-based solutions, and strategies for improving urban water supply.
@@ -91,7 +91,7 @@ This course focused on sustainable approaches to urban water management and the 
 **Platform:** Coursera  
 **Instructor:** Tyler Galarneau (PepsiCo)  
 **Completion Date:** December 18, 2026  
-**Certificate:** (Water Stewardship Academy.pdf)  
+**Certificate:** (4_Water Stewardship Academy.pdf)  
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/4ZVUKGMP3Z14
 
 This course explored water as a natural resource and an essential part of communities, economies, and business operations. It covered the water cycle and the connections between surface water and groundwater, as well as water governance, municipal water planning, water law, economics, water security, and corporate water stewardship. Particular attention was given to groundwater resources, including groundwater extraction, regional flow, contamination, and methods for investigating groundwater quantity and quality.
