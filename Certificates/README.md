@@ -4,7 +4,7 @@ This section presents selected online courses, English language proficiency, and
 
 ------------------------------------------------------------------------------------------------------
 
-# 1_Certificate - Online Courses in Water, Environmental Engineering & Sustainable Development - Coursera
+# 1_ Certificate - Online Courses in Water, Environmental Engineering & Sustainable Development - Coursera
 
 The following courses were completed through Coursera to strengthen my academic knowledge and broaden my understanding of water resources management, Environmental Engineering, and sustainable development.
 
@@ -18,7 +18,7 @@ The following courses were completed through Coursera to strengthen my academic 
 
 **Completion Date:** September 27, 2026
 
-**Certificate:** (1_Water Resources Management and Policy.pdf)
+**Certificate:** (1_ Water Resources Management and Policy.pdf)
 
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/F6225JPRFP2F
 
@@ -42,6 +42,8 @@ This course explored the institutional, regulatory, and policy dimensions of wat
 - **Module 5. Water as a Source of Conflict and Cooperation**  
   Transboundary water relations, hydro-hegemony, international water law, and cooperation mechanisms, with examples from the Nile and Senegal River Basins and the Mekong River Commission.
 
+  
+
 ### 1.2. Global Environmental Management
 
 **Institution:** Technical University of Denmark (DTU), Denmark  
@@ -52,7 +54,7 @@ This course explored the institutional, regulatory, and policy dimensions of wat
 
 **Completion Date:** October 12, 2026
 
-**Certificate:** (2_Global Environmental Management.pdf)
+**Certificate:** (2_ Global Environmental Management.pdf)
 
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/CEA45HA0P22P
 
@@ -75,13 +77,20 @@ This course examined global environmental challenges and the management approach
 - **Week/Module 5: Other Technologies**  
   Sustainable soil management, groundwater exploration and protection, nature-based solutions for wastewater treatment, and Integrated Water Resources Management.
 
+  
+
 ### 1.3. Sustainable Urban Water Systems
 
 **Institution:** Politecnico di Milano, Italy  
+
 **Platform:** Coursera  
+
 **Instructor:** Anita Raimondi
+
 **Completion Date:** October 18, 2026
-**Certificate:** (3_Sustainable Urban Water Systems.pdf)
+
+**Certificate:** (3_ Sustainable Urban Water Systems.pdf)
+
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/FWEIA1Q5RW7N
 
 This course focused on sustainable approaches to urban water management and the development of more resilient, water-sensitive cities. Particular attention was given to stormwater control, nature-based solutions, and strategies for improving urban water supply.
@@ -96,13 +105,20 @@ This course focused on sustainable approaches to urban water management and the 
 
 - **Module 4: Sustainable Water Supply Strategies**
 
+  
+
 ### 1.4. Water Stewardship Academy
 
 **Institution:** PepsiCo, in collaboration with Arizona State University  
+
 **Platform:** Coursera  
+
 **Instructor:** Tyler Galarneau (PepsiCo)  
+
 **Completion Date:** December 18, 2026  
-**Certificate:** (4_Water Stewardship Academy.pdf)  
+
+**Certificate:** (4_ Water Stewardship Academy.pdf)  
+
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/4ZVUKGMP3Z14
 
 This course explored water as a natural resource and an essential part of communities, economies, and business operations. It covered the water cycle and the connections between surface water and groundwater, as well as water governance, municipal water planning, water law, economics, water security, and corporate water stewardship. Particular attention was given to groundwater resources, including groundwater extraction, regional flow, contamination, and methods for investigating groundwater quantity and quality.
@@ -146,7 +162,7 @@ This course explored water as a natural resource and an essential part of commun
 ------------------------------------------------------------------------------------------------------
 
 
-## 2_Certificate - Academic IELTS Result
+## 2_ Certificate - Academic IELTS Result
 
 ### IELTS Academic – British Council
 
@@ -171,7 +187,7 @@ The IELTS Academic examination assessed my English language proficiency in the f
 
 -------------------------------------------------------------------------------------------------------
 
-## 3_Certificate - 14th International Civil Engineering Congress, Sharif University of Technology- For paper presentation and publication
+## 3_ Certificate - 14th International Civil Engineering Congress, Sharif University of Technology- For paper presentation and publication
 
 ### Evaluation of Courses Related to Water, Environmental Engineering, and Sustainable Development in the Undergraduate Civil Engineering Curricula of Iranian Universities: A Comparison of the Old and New Curricula
 
