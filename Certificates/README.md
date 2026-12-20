@@ -11,11 +11,17 @@ The following courses were completed through Coursera to strengthen my academic 
 ### 1.1. Water Resources Management and Policy
 
 **Institution:** University of Geneva, Switzerland  
+
 **Platform:** Coursera  
+
 **Instructors:** Christian Bréthaut and Géraldine Pflieger
+
 **Completion Date:** September 27, 2026
+
 **Certificate:** (1_Water Resources Management and Policy.pdf)
+
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/F6225JPRFP2F
+
 
 This course explored the institutional, regulatory, and policy dimensions of water resources management, with particular attention to the challenges of managing water as a shared resource.
 
@@ -39,10 +45,15 @@ This course explored the institutional, regulatory, and policy dimensions of wat
 ### 1.2. Global Environmental Management
 
 **Institution:** Technical University of Denmark (DTU), Denmark  
+
 **Platform:** Coursera  
+
 **Instructors:** Henrik Bregnhøj and Steffen Foss Hansen
+
 **Completion Date:** October 12, 2026
+
 **Certificate:** (2_Global Environmental Management.pdf)
+
 **Certificate Link:** https://www.coursera.org/account/accomplishments/verify/CEA45HA0P22P
 
 This course examined global environmental challenges and the management approaches and technologies used to support sustainable development. It covered environmental management across urban and rural settings, including water systems, waste management, and the protection of natural resources.
